@@ -24,6 +24,4 @@ function encontrarIndices(arr) {
     }
 }
 
-const numeros = [50, 10, 80, 20, 90, 30]
-const indices = encontrarIndices(numeros)
-console.log(indices)
+module.exports = encontrarIndices
